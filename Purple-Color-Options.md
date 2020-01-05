@@ -1,3 +1,4 @@
 - **rgb(14, 14, 53)** - matches the hero image on mobile, but a little fruitier?
 - rgb(3, 0, 30) - deeper, less red
 - rgb(3, 0, 45) - deeper
+- rgb(88, 46, 98) - redder, lighter, tries to match mobile hero image
